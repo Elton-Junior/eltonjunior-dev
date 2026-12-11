@@ -1,55 +1,55 @@
 {
-  "checked_at": "2026-12-09T23:45:09.471Z",
+  "checked_at": "2026-12-11T02:08:36.519Z",
   "sites": [
     {
       "url": "https://lt-seguradoras.vercel.app",
       "status": 200,
-      "ms": 620
+      "ms": 265
     },
     {
       "url": "https://jordan-custom.vercel.app",
       "status": 200,
-      "ms": 407
+      "ms": 296
     },
     {
       "url": "https://ordemflow-ten.vercel.app",
       "status": 200,
-      "ms": 1196
+      "ms": 1111
     },
     {
       "url": "https://crm-zeta-inky.vercel.app",
       "status": 200,
-      "ms": 2164
+      "ms": 2050
     },
     {
       "url": "https://avizo-three.vercel.app",
       "status": 200,
-      "ms": 1106
+      "ms": 1100
     },
     {
       "url": "https://rr-modas.vercel.app",
       "status": 200,
-      "ms": 1167
+      "ms": 1083
     },
     {
       "url": "https://cubas-metales-site.vercel.app",
       "status": 200,
-      "ms": 3624
+      "ms": 3622
     },
     {
       "url": "https://bolsaepoder.vercel.app",
       "status": 200,
-      "ms": 414
+      "ms": 250
     },
     {
       "url": "https://jefersonrodrigues-adv.vercel.app",
       "status": 200,
-      "ms": 404
+      "ms": 385
     },
     {
       "url": "https://grevillas.vercel.app",
       "status": 200,
-      "ms": 511
+      "ms": 396
     }
   ]
 }
